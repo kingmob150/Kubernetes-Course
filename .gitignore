@@ -1,0 +1,53 @@
+# 🧠 Kubernetes Manifests & VS Code Workspace
+
+# Ignore VS Code personal settings (keep shared configs if needed)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/*.code-snippets
+*.code-workspace
+
+# Ignore temp files and backups
+*.log
+*.bak
+*.tmp
+*.swp
+*~
+
+# Ignore kubeconfig backups and local cluster configs
+.kube/
+.kubeconfig
+*.kubeconfig.bak
+
+# Ignore Helm chart build artifacts
+charts/**/charts/
+charts/**/tmp/
+charts/**/.helmignore
+
+# Ignore Terraform state and plan files (if used alongside)
+*.tfstate
+*.tfplan
+*.terraform/
+
+# Ignore Python cache and telemetry logs
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite
+telemetry.log
+telemetry/*.log
+
+# Ignore Docker build cache and env files
+.env
+.envrc
+.dockerignore
+docker-compose.override.yml
+
+# Ignore node_modules if you use any frontend dashboards
+node_modules/
+npm-debug.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
